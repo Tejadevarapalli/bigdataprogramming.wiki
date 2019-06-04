@@ -35,8 +35,8 @@ The following steps were performed to complete the exercise
 ![](https://raw.githubusercontent.com/DharaniMuli/BigDataProgramming/master/images/hue.JPG)
 
 **Learning Outcomes**
-1) Understood the importance of cloudera.
-2) Hue is one of the new technologies that we heard of in this exercise.
+1) Cloudera.
+2) Hue for visualization.
 3) Executed HDFS commands
 
 
