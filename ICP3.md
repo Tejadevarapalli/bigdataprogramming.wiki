@@ -4,10 +4,10 @@
 
 Create a Map-Reduce Program to perform the task of matrix multiplication.
 
-Input:
+HDFS Input:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/icp3/output/input.JPG)
 
-Output:
+HDFS Output:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/icp3/output/output.JPG)
 
 ## Configurations/ steps followed:
