@@ -22,4 +22,4 @@ Output:
 
 ## My Learning Outcomes
 
-In today's lesson I got the fair idea of how to split given problem into map and reduce program by observing few examples matrix multiplication , BFS and DFS. 
+Understood, How map reduce works for Matrix multiplication, and also bfs and dfs.
