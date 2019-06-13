@@ -23,6 +23,10 @@ select distributer_name, Year, (vol_in-vol_out) diff from petrol where (vol_in-v
 select Country, year from sports where Total_medals>0 and sport='Shooting' order by year
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/ICP4_USECASE2.JPG)
 
+Bonus:
+1. Split the Petrol or Olympics Data and perform a meaningful Join Operation on the Data.
+2. Use where clause as condition in both Data
+
 create table olympic1  as select athelete,
 age,country,year,closing,sport from olympic;
 
@@ -35,3 +39,7 @@ olympic1 a join olympic2 b on
 a.athelete=b.athelete and a.year=b.year
 where country='United States'
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/bonus.JPG)
+
+My Learning Outcomes:
+Understood DDL and DML operations in HIVE and usage of HIVE.
+
