@@ -1,1 +1,10 @@
-A
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/1.query1.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/1.query2.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/1.query3.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/2.query1.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/2.query2.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/2.query3.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/2.query4.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/ICP4_USECASE1.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/ICP4_USECASE2.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/bonus.JPG)
