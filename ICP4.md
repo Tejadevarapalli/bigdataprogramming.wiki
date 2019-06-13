@@ -1,3 +1,9 @@
+In Class Exercise:
+1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data. 
+2. Create Hive Tables and Perform Queries for Use Case based on Olympics Data.
+
+**Queries and Output:**
+
 SELECT distributer_name,SUM(vol_OUT)  FROM  petrol GROUP  BY distributer_name;
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/1.query1.JPG)
 SELECT distributer_id,vol_OUTFROM petrol order by vol_OUT desc limit 10;
