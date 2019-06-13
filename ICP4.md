@@ -40,6 +40,6 @@ a.athelete=b.athelete and a.year=b.year
 where country='United States'
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP4/images/bonus.JPG)
 
-My Learning Outcomes:
+**My Learning Outcomes:**
 Understood DDL and DML operations in HIVE and usage of HIVE.
 
