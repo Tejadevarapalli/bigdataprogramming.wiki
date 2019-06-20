@@ -13,12 +13,12 @@ book with genere scifi
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.5.JPG)
 
 **Film Dataset**
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.6.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.6.PNG)
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.7.JPG)
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.8.JPG)
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.9.JPG)
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.10.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.7.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.8.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.9.PNG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/1.10.PNG)
 
 **BONUS**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/ICP6/images/b1.JPG)
