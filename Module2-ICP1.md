@@ -53,11 +53,11 @@ Secondary sorting is used to sort the values in the reducer phase. Take any inpu
 code
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4code.JPG)
 
-**input**
+input
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4input1.JPG)
 
-**output**
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4output1.JPG)
+output
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4ouput1.JPG)
 
 **Bonus**
 Looking at the word count example above, count the frequency of characters Implement the example using character count in the given input with MapReduce algorithm
