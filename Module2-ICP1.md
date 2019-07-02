@@ -51,7 +51,7 @@ Output:
 Secondary sorting is used to sort the values in the reducer phase. Take any input of your interest and perform secondary sorting on it. 
 
 code
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/bonuscode.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4code.JPG)
 
 **input**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4input.JPG)
