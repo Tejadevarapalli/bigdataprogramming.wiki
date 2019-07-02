@@ -54,6 +54,7 @@ code
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4code.JPG)
 
 input
+
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/4input1.JPG)
 
 output
@@ -66,6 +67,7 @@ code:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/bonuscode.JPG)
 
 Input:
+
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab1/1.3input.JPG)
 
 Output:
