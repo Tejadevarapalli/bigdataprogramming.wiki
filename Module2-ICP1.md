@@ -77,9 +77,9 @@ My learning Outcomes:
 1. Understood, How to run spark queries for map reduce and also the usage of different transformations and actions.
 
 
-Loom video link for ICP:
+youtube video link for ICP:
 
-https://www.loom.com/share/771bcea4b3664aea85bb45dbf3fbd9d1
+https://www.youtube.com/watch?v=BaqLs0JX5So&feature=youtu.be
 
 
 
