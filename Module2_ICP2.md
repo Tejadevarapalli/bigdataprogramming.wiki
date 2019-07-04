@@ -21,6 +21,8 @@ Apache Spark is a unified analytics engine for big data processing, with built-i
 **Output**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab2/Images/bfsoutput.JPG)
 
+**Bonus**
+
 **Depth First Search**
 
 **Input**
@@ -30,6 +32,11 @@ Apache Spark is a unified analytics engine for big data processing, with built-i
 **Output**
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab2/Images/dfsoutput.JPG)
+
+My learning Outcome:
+
+Implementation of sorting algorithm and UDF in spark scala.
+
 
 
 
