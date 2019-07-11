@@ -30,5 +30,5 @@ Write a spark character frequency program of Spark Streaming received from a dat
 **Bonusoutput**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab4/images/bonusoutput.JPG)
 
-**My learning output**
+**My learning outcome**
 Map reduce in spark using streaming data
