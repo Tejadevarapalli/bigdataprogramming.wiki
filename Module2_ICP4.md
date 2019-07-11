@@ -22,7 +22,7 @@ Write a spark character frequency program of Spark Streaming received from a dat
 
 **Output2**
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab4/images/output2.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab4/images/outpu2.JPG)
 
 **bonuscode**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab4/images/bonuscode.JPG)
