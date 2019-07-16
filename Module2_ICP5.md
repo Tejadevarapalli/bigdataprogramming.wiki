@@ -41,6 +41,11 @@ Part –1:
 3.what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/bonus2.JPG)
 
+**Output**
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output5.JPG)
+
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output6.JPG)
+
 
 **My Learning Outcomes**
 
