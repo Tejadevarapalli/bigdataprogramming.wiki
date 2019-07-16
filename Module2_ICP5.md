@@ -27,7 +27,9 @@ Part –1:
 9.Vertex in-Degree, Vertex out-Degree, Apply the motif findings.
 **Code**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/code6.JPG)
+
 **Output**
+
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/1.JPG)
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/2.JPG)
@@ -42,9 +44,9 @@ Part –1:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/bonus2.JPG)
 
 **Output**
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output5.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output4.JPG)
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output6.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output5.JPG)
 
 
 **My Learning Outcomes**
