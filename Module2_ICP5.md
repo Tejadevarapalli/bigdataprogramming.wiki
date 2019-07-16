@@ -19,13 +19,12 @@ Part –1:
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/code4.JPG)
 
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/code5.JPG)
-7.Show some vertices
-8.Show some edges
+7.Show some vertices, Show some edges
 **Output**
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output1.JPG)
 
-9.Vertex in-Degree
-10.Vertex out-Degree
-11.Apply the motif findings.
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output2.JPG)
+9.Vertex in-Degree, Vertex out-Degree, Apply the motif findings.
 **Code**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/code6.JPG)
 **Output**
