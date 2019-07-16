@@ -43,13 +43,14 @@ Part –1:
 2.what are the most common destinations in the dataset from location to location.
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/bonus1.JPG)
 
+**Output**
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output5.JPG)
+
 3.what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/bonus2.JPG)
 
 **Output**
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output4.JPG)
-
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab5/Images/output5.JPG)
 
 
 **My Learning Outcomes**
