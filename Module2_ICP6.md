@@ -23,13 +23,13 @@
 Output
 ![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output1.JPG)
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output3.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output3.PNG)
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output4.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output4.PNG)
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output4.1.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output4.1.PNG)
 
-![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output5.JPG)
+![](https://raw.githubusercontent.com/Tejadevarapalli/bigdataprogramming/master/Module2Lab6/images/output5.PNG)
 **Bonus**
 **BFS**
 
