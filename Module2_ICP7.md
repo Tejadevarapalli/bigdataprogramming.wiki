@@ -3,9 +3,6 @@
 **Lesson Overview:**
 MLlib is Apache Spark's scalable machine learning library, with APIs in Java, Scala, Python, and R.
 
-# In Class Programming 7 for Module_2
-
-## Implementing Classification Algorithms
 **1.Naïve Bayes**
 
 ![](https://raw.githubusercontent.com/pavankotas/BigDataProgramming/master/ICP2-7/ScalaMachineLearning/images/1-1.PNG)
